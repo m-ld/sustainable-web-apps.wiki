@@ -1,0 +1,11 @@
+@startsalt
+'https://plantuml.com/salt
+{
+    3 {^Person
+      name      | "Jane Doe              "
+      jobTitle  | "Professor             "
+      telephone | "(425) 123-4567        "
+      url       | "http://www.janedoe.com"
+    }
+}
+@endsalt

@@ -1,0 +1,20 @@
+@startsalt
+'https://plantuml.com/salt
+
+{
+    {
+        1 {^
+          "Hello Web Zero!              "
+        }
+        .
+        2 {+
+          That was an editable item
+          and so is this
+          "                             "
+        }
+    } | {^
+      You have
+      2 items!
+    }
+}
+@endsalt

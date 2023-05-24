@@ -3,18 +3,20 @@
 
 {
     {
-        1 {^
+        1 {
           "Hello Web Zero!              "
         }
-        .
-        2 {+
+        2 {
           That was an editable item
           and so is this
           "                             "
         }
-    } | {^
-      You have
-      2 items!
+    } | {
+        {
+          You have
+          2 items!
+        }
+        [Add]
     }
 }
 @endsalt

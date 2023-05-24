@@ -27,7 +27,7 @@ We certainly don't want to build a fully-featured website builder; so the **wz p
 
 The data in a **wz page** is, of course, linked data. The **wz pages**-specific data is layout information – markup. But markup of what? Whatever you put in!
 
-Drop in a person's details, and you get the person as a list item with the properties being editable in the text box. In this case, the markup is just where that person's details appear in the overall list.
+Drop in a person's details, and you get the person as a list item with the properties being editable. In this case, the markup is just where that person's details appear in the overall list.
 
 ```json
 {

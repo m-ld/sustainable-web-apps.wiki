@@ -1,9 +1,9 @@
 <map version="freeplane 1.8.0">
 <!--To view this file, download free mind mapping software Freeplane from http://freeplane.sourceforge.net -->
-<node TEXT="Web&#xa;Zero" FOLDED="false" ID="ID_1866371287" CREATED="1682580345992" MODIFIED="1682580358061" STYLE="oval">
+<node TEXT="Sustainable&#xa;Web Apps" FOLDED="false" ID="ID_1866371287" CREATED="1682580345992" MODIFIED="1684931766590" STYLE="oval">
 <font SIZE="18"/>
 <hook NAME="MapStyle">
-    <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" fit_to_viewport="false" show_note_icons="true"/>
+    <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" show_note_icons="true" fit_to_viewport="false"/>
 
 <map_styles>
 <stylenode LOCALIZED_TEXT="styles.root_node" STYLE="oval" UNIFORM_SHAPE="true" VGAP_QUANTITY="24.0 pt">
@@ -63,9 +63,10 @@
 </stylenode>
 </map_styles>
 </hook>
-<hook NAME="AutomaticEdgeColor" COUNTER="8" RULE="ON_BRANCH_CREATION"/>
-<node TEXT="vision" POSITION="right" ID="ID_177506606" CREATED="1682580476257" MODIFIED="1682580538384">
-<edge COLOR="#0000ff"/>
+<hook NAME="AutomaticEdgeColor" COUNTER="10" RULE="ON_BRANCH_CREATION"/>
+<node TEXT="vision" POSITION="right" ID="ID_51081423" CREATED="1684931804884" MODIFIED="1684931818967">
+<edge COLOR="#007c7c"/>
+<node TEXT="Web Zero" ID="ID_1396263991" CREATED="1684931745706" MODIFIED="1684931748453">
 <node TEXT="web of apps and data" ID="ID_1863160930" CREATED="1682580546315" MODIFIED="1682580797546">
 <node TEXT="multi-collaborator editable" ID="ID_1450959175" CREATED="1682580573316" MODIFIED="1682580574532"/>
 <node TEXT="owned by anyone" ID="ID_1315964598" CREATED="1682580576252" MODIFIED="1682580580191"/>
@@ -98,6 +99,7 @@
 <node TEXT="in GraphQL, implicit context" ID="ID_117602384" CREATED="1682952254545" MODIFIED="1682952277047"/>
 </node>
 <node TEXT="admits many kinds of connectors" ID="ID_165652771" CREATED="1682953157737" MODIFIED="1682953181567"/>
+</node>
 </node>
 </node>
 <node TEXT="use-cases" POSITION="right" ID="ID_1513327010" CREATED="1682580667078" MODIFIED="1682580676203">
@@ -205,7 +207,6 @@
     </p>
   </body>
 </html>
-
 </richcontent>
 </node>
 <node TEXT="information exists at a location" ID="ID_330220075" CREATED="1682954112339" MODIFIED="1682954118134"/>
@@ -225,28 +226,6 @@
 <node TEXT="Web 2.0 retrofitted RW security" ID="ID_622211804" CREATED="1683036433800" MODIFIED="1683036528023"/>
 </node>
 </node>
-</node>
-</node>
-<node TEXT="email" POSITION="right" ID="ID_1818030936" CREATED="1683099566837" MODIFIED="1683099572439">
-<edge COLOR="#007c00"/>
-<node TEXT="Qs" ID="ID_191034175" CREATED="1683033499706" MODIFIED="1683099576136">
-<node TEXT="in specification" ID="ID_484482191" CREATED="1683033561010" MODIFIED="1683033568897">
-<icon BUILTIN="button_ok"/>
-</node>
-<node TEXT="how is data" ID="ID_125600504" CREATED="1683033501686" MODIFIED="1683033516493">
-<node TEXT="persisted" ID="ID_1226310152" CREATED="1683033516717" MODIFIED="1683033519024"/>
-<node TEXT="discovered" ID="ID_1233430128" CREATED="1683033519361" MODIFIED="1683033523794"/>
-</node>
-<node TEXT="how to establish" ID="ID_361083082" CREATED="1683033530983" MODIFIED="1683033536181">
-<node TEXT="provenance" ID="ID_1646113529" CREATED="1683033536563" MODIFIED="1683033539196"/>
-<node TEXT="trust" ID="ID_247032115" CREATED="1683033539409" MODIFIED="1683033540760"/>
-<node TEXT="ownership" ID="ID_1238527517" CREATED="1683033544899" MODIFIED="1683033552798"/>
-</node>
-</node>
-<node TEXT="narrative" ID="ID_1399772491" CREATED="1683099577590" MODIFIED="1683099579651">
-<node TEXT="DX" ID="ID_300503883" CREATED="1683099579930" MODIFIED="1683099582396"/>
-<node TEXT="Demo is not product" ID="ID_977741226" CREATED="1683099606683" MODIFIED="1683099619545"/>
-<node TEXT="Solid-like" ID="ID_954005643" CREATED="1683099582653" MODIFIED="1683099586896"/>
 </node>
 </node>
 </node>

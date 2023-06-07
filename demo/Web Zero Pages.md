@@ -1,4 +1,4 @@
-# Demo App Possibilities
+# Web Zero "Pages"
 
 > Throughout the project we will demonstrate that the library is adoptable by creating and maintaining two web apps. One will be a vanilla Javascript app over the browser DOM. The other will be the same app built using React.js, to show how our library operates as a data layer solution compatible with this, and other, web MV* frameworks.
 
@@ -9,9 +9,7 @@ Apps using Web Zero:
 - persist data between sessions, in user storage or optional cloud backup
 - demonstrate the advantages of Linked Data, both within the app and in the ability to integrate its data with other linked data apps
 
-## ideas
-
-### "wz pages"
+## idea
 
 This idea riffs directly off the original concept for Web Zero, which was a way to develop web _pages_ that are collaborative by default.
 
@@ -23,7 +21,7 @@ The motivating use-case for the app is a university research group. They want a 
 
 We certainly don't want to build a fully-featured website builder; so the **wz pages** model is both very basic and very free-form; more like a way to plop editable content boxes into a mostly-predetermined layout. We shouldn't get too carried away with this, because we only want to show the potential; the demo version could just be an ordered list of text boxes, down the middle of the page, with some (un-editable) default meta-information to one side.
 
-![Jane Doe](img/wz-page-list.wireframe.svg)
+![Jane Doe](../img/wz-page-list.wireframe.svg)
 
 The data in a **wz page** is, of course, linked data. The **wz pages**-specific data is layout information – markup. But markup of what? Whatever you put in!
 
@@ -41,6 +39,6 @@ Drop in a person's details, and you get the person as a list item with the prope
 ```
 becomes
 
-![Jane Doe](img/wz-page-janedoe.wireframe.svg)
+![Jane Doe](../img/wz-page-janedoe.wireframe.svg)
 
 Of course there are many ways we could improve this experience (that's the point!). To get to the power of linked data quickly, though, the next magic to add is to be able to include Persons whose data is not pasted in, but _referenced_, e.g. from a convenient JSON-LD end-point. Then, show that such persons are not editable here, but can still be included in meta-information.
